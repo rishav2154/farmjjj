@@ -65,40 +65,45 @@
   --color-wheat-foreground: var(--wheat-foreground);
   --color-earth: var(--earth);
   --color-leaf: var(--leaf);
+  --color-cross: var(--cross);
+  --color-cross-foreground: var(--cross-foreground);
   --font-display: "Fraunces", Georgia, serif;
   --font-sans: "Inter", system-ui, sans-serif;
 }
 
 :root {
   --radius: 0.75rem;
-  /* Pharmacy white */
-  --background: oklch(0.995 0.003 145);
-  --foreground: oklch(0.20 0.04 150);
+  /* Pharmacy white with subtle green tint */
+  --background: oklch(0.985 0.012 148);
+  --foreground: oklch(0.22 0.05 150);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.20 0.04 150);
+  --card-foreground: oklch(0.22 0.05 150);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.20 0.04 150);
+  --popover-foreground: oklch(0.22 0.05 150);
   /* Dark medical green */
-  --primary: oklch(0.38 0.11 152);
+  --primary: oklch(0.36 0.12 152);
   --primary-foreground: oklch(0.99 0.005 145);
   /* Light/leaf green */
-  --leaf: oklch(0.72 0.16 148);
-  --secondary: oklch(0.95 0.04 148);
-  --secondary-foreground: oklch(0.28 0.08 152);
-  --muted: oklch(0.96 0.02 148);
-  --muted-foreground: oklch(0.45 0.03 150);
-  --accent: oklch(0.88 0.08 148);
-  --accent-foreground: oklch(0.22 0.06 152);
-  /* Medical red cross */
-  --wheat: oklch(0.60 0.22 25);
-  --wheat-foreground: oklch(0.99 0.005 145);
+  --leaf: oklch(0.70 0.17 148);
+  --secondary: oklch(0.94 0.05 148);
+  --secondary-foreground: oklch(0.26 0.09 152);
+  --muted: oklch(0.95 0.03 148);
+  --muted-foreground: oklch(0.42 0.04 150);
+  --accent: oklch(0.85 0.10 148);
+  --accent-foreground: oklch(0.22 0.07 152);
+  /* Honey-gold accent (replaces former red wheat) */
+  --wheat: oklch(0.78 0.14 95);
+  --wheat-foreground: oklch(0.22 0.07 95);
+  /* True medical red cross — used sparingly */
+  --cross: oklch(0.60 0.22 25);
+  --cross-foreground: oklch(0.99 0.005 145);
   /* Warm brown touch */
-  --earth: oklch(0.45 0.07 55);
+  --earth: oklch(0.45 0.08 55);
   --destructive: oklch(0.58 0.23 27);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.90 0.02 148);
+  --border: oklch(0.88 0.03 148);
   --input: oklch(0.92 0.02 148);
-  --ring: oklch(0.38 0.11 152);
+  --ring: oklch(0.36 0.12 152);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -115,25 +120,32 @@
 }
 
 .dark {
-  --background: oklch(0.129 0.042 264.695);
-  --foreground: oklch(0.984 0.003 247.858);
-  --card: oklch(0.208 0.042 265.755);
-  --card-foreground: oklch(0.984 0.003 247.858);
-  --popover: oklch(0.208 0.042 265.755);
-  --popover-foreground: oklch(0.984 0.003 247.858);
-  --primary: oklch(0.929 0.013 255.508);
-  --primary-foreground: oklch(0.208 0.042 265.755);
-  --secondary: oklch(0.279 0.041 260.031);
-  --secondary-foreground: oklch(0.984 0.003 247.858);
-  --muted: oklch(0.279 0.041 260.031);
-  --muted-foreground: oklch(0.704 0.04 256.788);
-  --accent: oklch(0.279 0.041 260.031);
-  --accent-foreground: oklch(0.984 0.003 247.858);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(1 0 0 / 10%);
+  /* Dark pharmacy — deep forest */
+  --background: oklch(0.16 0.04 152);
+  --foreground: oklch(0.96 0.02 148);
+  --card: oklch(0.21 0.05 152);
+  --card-foreground: oklch(0.96 0.02 148);
+  --popover: oklch(0.21 0.05 152);
+  --popover-foreground: oklch(0.96 0.02 148);
+  --primary: oklch(0.72 0.17 148);
+  --primary-foreground: oklch(0.16 0.05 152);
+  --leaf: oklch(0.78 0.18 148);
+  --secondary: oklch(0.26 0.06 152);
+  --secondary-foreground: oklch(0.96 0.02 148);
+  --muted: oklch(0.25 0.05 152);
+  --muted-foreground: oklch(0.75 0.03 148);
+  --accent: oklch(0.32 0.08 152);
+  --accent-foreground: oklch(0.96 0.02 148);
+  --wheat: oklch(0.82 0.15 95);
+  --wheat-foreground: oklch(0.20 0.08 95);
+  --cross: oklch(0.65 0.22 25);
+  --cross-foreground: oklch(0.99 0.005 145);
+  --earth: oklch(0.65 0.10 55);
+  --destructive: oklch(0.65 0.22 25);
+  --destructive-foreground: oklch(0.99 0.005 145);
+  --border: oklch(1 0 0 / 12%);
   --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.551 0.027 264.364);
+  --ring: oklch(0.72 0.17 148);
   --chart-1: oklch(0.488 0.243 264.376);
   --chart-2: oklch(0.696 0.17 162.48);
   --chart-3: oklch(0.769 0.188 70.08);
@@ -168,7 +180,46 @@
 
 @layer utilities {
   .bg-hero-gradient {
-    background-image: linear-gradient(135deg, oklch(0.26 0.08 152) 0%, oklch(0.38 0.11 152) 55%, oklch(0.30 0.09 152) 100%);
+    background-image: linear-gradient(135deg, oklch(0.24 0.09 152) 0%, oklch(0.38 0.13 152) 55%, oklch(0.28 0.10 152) 100%);
+  }
+
+  /* Pharmacy plus-sign + pill pattern background */
+  .bg-pharmacy {
+    background-color: var(--background);
+    background-image:
+      radial-gradient(circle at 20% 30%, color-mix(in oklab, var(--leaf) 18%, transparent), transparent 50%),
+      radial-gradient(circle at 80% 70%, color-mix(in oklab, var(--primary) 16%, transparent), transparent 55%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'><g fill='none' stroke='%23166534' stroke-opacity='0.08' stroke-width='1.5'><path d='M30 18v24M18 30h24'/><rect x='8' y='8' width='10' height='4' rx='2'/><rect x='42' y='48' width='10' height='4' rx='2' transform='rotate(45 47 50)'/></g></svg>");
+    background-size: auto, auto, 60px 60px;
+  }
+  .dark .bg-pharmacy {
+    background-image:
+      radial-gradient(circle at 20% 30%, color-mix(in oklab, var(--leaf) 14%, transparent), transparent 50%),
+      radial-gradient(circle at 80% 70%, color-mix(in oklab, var(--primary) 24%, transparent), transparent 55%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'><g fill='none' stroke='%234ade80' stroke-opacity='0.10' stroke-width='1.5'><path d='M30 18v24M18 30h24'/><rect x='8' y='8' width='10' height='4' rx='2'/><rect x='42' y='48' width='10' height='4' rx='2' transform='rotate(45 47 50)'/></g></svg>");
+    background-size: auto, auto, 60px 60px;
+  }
+
+  /* 3D floating orb backdrop */
+  .bg-orb-3d {
+    position: absolute; inset: 0; overflow: hidden; pointer-events: none;
+  }
+  .bg-orb-3d::before, .bg-orb-3d::after {
+    content: ""; position: absolute; border-radius: 9999px; filter: blur(60px);
+    animation: orb-float 14s ease-in-out infinite;
+  }
+  .bg-orb-3d::before {
+    width: 28rem; height: 28rem; left: -6rem; top: -6rem;
+    background: radial-gradient(circle, color-mix(in oklab, var(--leaf) 60%, transparent), transparent 70%);
+  }
+  .bg-orb-3d::after {
+    width: 32rem; height: 32rem; right: -8rem; bottom: -8rem;
+    background: radial-gradient(circle, color-mix(in oklab, var(--primary) 55%, transparent), transparent 70%);
+    animation-delay: -7s;
+  }
+  @keyframes orb-float {
+    0%,100% { transform: translate3d(0,0,0) scale(1); }
+    50% { transform: translate3d(40px,-30px,0) scale(1.08); }
   }
   .text-balance { text-wrap: balance; }
   @keyframes float-leaf {
@@ -211,5 +262,26 @@
       0 4px 0 color-mix(in oklab, var(--primary) 50%, black 50%),
       0 6px 12px rgba(0,0,0,0.35),
       0 12px 24px rgba(0,0,0,0.25);
+  }
+
+  /* Custom cursor pop follower */
+  .cursor-pop-dot {
+    position: fixed; top: 0; left: 0; width: 36px; height: 36px;
+    border-radius: 9999px; pointer-events: none; z-index: 9999;
+    background: radial-gradient(circle, color-mix(in oklab, var(--leaf) 60%, transparent), transparent 70%);
+    mix-blend-mode: multiply;
+    transform: translate(-50%, -50%) scale(1);
+    transition: transform .25s cubic-bezier(.34,1.56,.64,1), opacity .2s ease;
+  }
+  .dark .cursor-pop-dot { mix-blend-mode: screen; }
+  .cursor-pop-dot.is-hover { transform: translate(-50%, -50%) scale(2.2); }
+
+  /* Hover-lift utility for any clickable */
+  .lift {
+    transition: transform .35s cubic-bezier(.34,1.56,.64,1), box-shadow .35s ease;
+  }
+  .lift:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 18px 40px -16px color-mix(in oklab, var(--primary) 40%, transparent);
   }
 }

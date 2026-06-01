@@ -1,0 +1,89 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { SiteLayout } from "@/components/SiteLayout";
+import { Button } from "@/components/ui/button";
+import { Mail, Phone, MapPin, MessageCircle, Globe2 } from "lucide-react";
+
+export const Route = createFileRoute("/contact")({
+  head: () => ({
+    meta: [
+      { title: "Contact — The Real Farms" },
+      { name: "description", content: "Request a quote, samples or pricing. Exporting premium agricultural products to 23+ countries." },
+      { property: "og:title", content: "Contact — The Real Farms" },
+      { property: "og:description", content: "Request a quote, samples or pricing." },
+    ],
+  }),
+  component: ContactPage,
+});
+
+const channels = [
+  { icon: Mail, k: "Email", v: "info@therealfarms.com", href: "mailto:info@therealfarms.com" },
+  { icon: Phone, k: "Direct call", v: "+91 90000 00000", href: "tel:+919000000000" },
+  { icon: MessageCircle, k: "WhatsApp", v: "Quick inquiry chat", href: "#" },
+  { icon: Globe2, k: "Export desk", v: "Worldwide shipments", href: "#" },
+];
+
+function ContactPage() {
+  return (
+    <SiteLayout>
+      <section className="relative overflow-hidden">
+        <div className="bg-orb-3d" aria-hidden />
+        <div className="relative mx-auto grid max-w-7xl gap-12 px-6 pt-20 pb-24 lg:grid-cols-[1.05fr_1fr]">
+          <div>
+            <span className="text-xs uppercase tracking-[0.25em] text-earth">Contact</span>
+            <h1 className="mt-3 font-display text-5xl font-semibold leading-[1.05] md:text-7xl">
+              Let's grow your <em className="not-italic text-primary">supply chain.</em>
+            </h1>
+            <p className="mt-6 max-w-xl text-lg text-muted-foreground">
+              Tell us your product, quantity and destination — we'll come back with pricing
+              and a packaging proposal within 24 hours.
+            </p>
+
+            <div className="mt-10 grid gap-4 sm:grid-cols-2">
+              {channels.map((c) => (
+                <a key={c.k} href={c.href} className="lift group flex items-center gap-4 rounded-2xl border border-border bg-card p-5">
+                  <span className="grid h-12 w-12 place-items-center rounded-xl bg-leaf/20 text-primary transition-transform group-hover:scale-110 group-hover:rotate-6">
+                    <c.icon className="h-5 w-5" />
+                  </span>
+                  <div>
+                    <div className="text-xs uppercase tracking-widest text-muted-foreground">{c.k}</div>
+                    <div className="font-medium">{c.v}</div>
+                  </div>
+                </a>
+              ))}
+            </div>
+
+            <div className="mt-8 inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-2 text-sm text-muted-foreground">
+              <MapPin className="h-4 w-4 text-primary" /> Exporting from India to 23+ countries
+            </div>
+          </div>
+
+          <form onSubmit={(e) => e.preventDefault()} className="lift rounded-3xl border border-border bg-card/95 p-8 shadow-xl backdrop-blur md:p-10">
+            <h2 className="font-display text-2xl font-semibold">Request a quote</h2>
+            <p className="mt-1 text-sm text-muted-foreground">We respond within 24 hours.</p>
+            <div className="mt-6 grid gap-4">
+              <label className="block text-sm">
+                <span className="font-medium">Full name</span>
+                <input required className="mt-1 w-full rounded-lg border border-input bg-background px-3 py-2.5 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-leaf/40" />
+              </label>
+              <div className="grid gap-4 sm:grid-cols-2">
+                <label className="block text-sm">
+                  <span className="font-medium">Email</span>
+                  <input type="email" required className="mt-1 w-full rounded-lg border border-input bg-background px-3 py-2.5 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-leaf/40" />
+                </label>
+                <label className="block text-sm">
+                  <span className="font-medium">Country</span>
+                  <input required className="mt-1 w-full rounded-lg border border-input bg-background px-3 py-2.5 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-leaf/40" />
+                </label>
+              </div>
+              <label className="block text-sm">
+                <span className="font-medium">Product & quantity</span>
+                <textarea required rows={4} placeholder="e.g. 5 tons turmeric powder, 2 tons sunflower oil" className="mt-1 w-full rounded-lg border border-input bg-background px-3 py-2.5 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-leaf/40" />
+              </label>
+              <Button type="submit" size="lg">Send inquiry</Button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </SiteLayout>
+  );
+}
