@@ -56,11 +56,13 @@ function useCount(target: number, start: boolean, duration = 1600) {
 function Stat({ value, suffix, label, start }: { value: number; suffix: string; label: string; start: boolean }) {
   const n = useCount(value, start);
   return (
-    <div className="text-center">
-      <div className="font-display text-5xl md:text-6xl font-semibold text-wheat tabular-nums">
-        {n}{suffix}
+    <div className="group text-center perspective-1000">
+      <div className="preserve-3d transition-transform duration-500 group-hover:[transform:rotateX(15deg)_rotateY(-10deg)_scale(1.08)]">
+        <div className="font-display text-6xl md:text-7xl font-bold text-wheat tabular-nums stat-3d animate-spin-3d">
+          {n}{suffix}
+        </div>
       </div>
-      <div className="mt-2 text-sm uppercase tracking-[0.18em] text-primary-foreground/70">{label}</div>
+      <div className="mt-4 text-sm uppercase tracking-[0.18em] text-primary-foreground/80">{label}</div>
     </div>
   );
 }
@@ -202,9 +204,9 @@ function Index() {
             {products.map((p) => (
               <article
                 key={p.name}
-                className="group relative overflow-hidden rounded-2xl border border-border bg-card p-8 transition-all hover:-translate-y-1 hover:shadow-xl hover:shadow-primary/10"
+                className="group hover-pop relative overflow-hidden rounded-2xl border border-border bg-card p-8"
               >
-                <div className="grid h-14 w-14 place-items-center rounded-xl bg-primary text-primary-foreground transition-colors group-hover:bg-wheat group-hover:text-wheat-foreground">
+                <div className="grid h-14 w-14 place-items-center rounded-xl bg-primary text-primary-foreground transition-all duration-500 group-hover:bg-wheat group-hover:text-wheat-foreground group-hover:scale-110 group-hover:rotate-6">
                   <p.icon className="h-7 w-7" />
                 </div>
                 <h3 className="mt-6 font-display text-2xl font-semibold">{p.name}</h3>
@@ -311,7 +313,10 @@ function Index() {
           <div className="mt-10 flex flex-wrap justify-center gap-4">
             <Button variant="hero" size="xl">Request a Quote</Button>
             <Button variant="heroOutline" size="xl" asChild>
-              <a href="mailto:info@therealfarms.com"><Mail /> info@therealfarms.com</a>
+              <a href="mailto:info@therealfarms.com">
+                <Mail />
+                <span>info@therealfarms.com</span>
+              </a>
             </Button>
           </div>
           <div className="mt-12 flex flex-wrap justify-center gap-8 text-sm text-primary-foreground/70">
