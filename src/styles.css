@@ -71,34 +71,34 @@
 
 :root {
   --radius: 0.75rem;
-  /* Cream White #F8F5E9 */
-  --background: oklch(0.973 0.022 95);
-  --foreground: oklch(0.22 0.04 145);
-  --card: oklch(0.985 0.012 95);
-  --card-foreground: oklch(0.22 0.04 145);
-  --popover: oklch(0.985 0.012 95);
-  --popover-foreground: oklch(0.22 0.04 145);
-  /* Forest Green #1B5E20 */
-  --primary: oklch(0.40 0.12 145);
-  --primary-foreground: oklch(0.98 0.02 95);
-  /* Leaf Green #4CAF50 */
-  --leaf: oklch(0.66 0.17 145);
-  --secondary: oklch(0.93 0.04 95);
-  --secondary-foreground: oklch(0.30 0.08 145);
-  --muted: oklch(0.93 0.03 95);
-  --muted-foreground: oklch(0.45 0.04 125);
-  --accent: oklch(0.78 0.12 85);
-  --accent-foreground: oklch(0.22 0.05 145);
-  /* Golden Wheat #D4A017 */
-  --wheat: oklch(0.74 0.14 85);
-  --wheat-foreground: oklch(0.22 0.05 145);
-  /* Earth Brown #6D4C41 */
-  --earth: oklch(0.42 0.05 50);
-  --destructive: oklch(0.55 0.22 27);
+  /* Pharmacy white */
+  --background: oklch(0.995 0.003 145);
+  --foreground: oklch(0.20 0.04 150);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.20 0.04 150);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.20 0.04 150);
+  /* Dark medical green */
+  --primary: oklch(0.38 0.11 152);
+  --primary-foreground: oklch(0.99 0.005 145);
+  /* Light/leaf green */
+  --leaf: oklch(0.72 0.16 148);
+  --secondary: oklch(0.95 0.04 148);
+  --secondary-foreground: oklch(0.28 0.08 152);
+  --muted: oklch(0.96 0.02 148);
+  --muted-foreground: oklch(0.45 0.03 150);
+  --accent: oklch(0.88 0.08 148);
+  --accent-foreground: oklch(0.22 0.06 152);
+  /* Medical red cross */
+  --wheat: oklch(0.60 0.22 25);
+  --wheat-foreground: oklch(0.99 0.005 145);
+  /* Warm brown touch */
+  --earth: oklch(0.45 0.07 55);
+  --destructive: oklch(0.58 0.23 27);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.88 0.03 90);
-  --input: oklch(0.90 0.025 90);
-  --ring: oklch(0.40 0.12 145);
+  --border: oklch(0.90 0.02 148);
+  --input: oklch(0.92 0.02 148);
+  --ring: oklch(0.38 0.11 152);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -168,7 +168,7 @@
 
 @layer utilities {
   .bg-hero-gradient {
-    background-image: linear-gradient(135deg, oklch(0.28 0.09 145) 0%, oklch(0.40 0.12 145) 60%, oklch(0.32 0.10 145) 100%);
+    background-image: linear-gradient(135deg, oklch(0.26 0.08 152) 0%, oklch(0.38 0.11 152) 55%, oklch(0.30 0.09 152) 100%);
   }
   .text-balance { text-wrap: balance; }
   @keyframes float-leaf {
@@ -181,4 +181,35 @@
     50% { transform: rotate(2deg); }
   }
   .animate-wheat { animation: wheat-sway 4s ease-in-out infinite; transform-origin: bottom center; }
+
+  /* Pop / 3D effects */
+  .perspective-1000 { perspective: 1000px; }
+  .preserve-3d { transform-style: preserve-3d; }
+  @keyframes pop-in {
+    0% { transform: scale(0.6) translateY(20px); opacity: 0; }
+    70% { transform: scale(1.06) translateY(-4px); opacity: 1; }
+    100% { transform: scale(1) translateY(0); opacity: 1; }
+  }
+  .animate-pop-in { animation: pop-in 0.7s cubic-bezier(.34,1.56,.64,1) both; }
+  @keyframes spin-3d {
+    0% { transform: rotateX(-60deg) scale(0.7); opacity: 0; }
+    100% { transform: rotateX(0deg) scale(1); opacity: 1; }
+  }
+  .animate-spin-3d { animation: spin-3d 1s cubic-bezier(.34,1.56,.64,1) both; }
+  .hover-pop {
+    transition: transform .35s cubic-bezier(.34,1.56,.64,1), box-shadow .35s ease;
+  }
+  .hover-pop:hover {
+    transform: translateY(-8px) scale(1.04) rotateX(4deg);
+    box-shadow: 0 25px 50px -12px color-mix(in oklab, var(--primary) 35%, transparent);
+  }
+  .stat-3d {
+    text-shadow:
+      0 1px 0 color-mix(in oklab, var(--primary) 80%, black 20%),
+      0 2px 0 color-mix(in oklab, var(--primary) 70%, black 30%),
+      0 3px 0 color-mix(in oklab, var(--primary) 60%, black 40%),
+      0 4px 0 color-mix(in oklab, var(--primary) 50%, black 50%),
+      0 6px 12px rgba(0,0,0,0.35),
+      0 12px 24px rgba(0,0,0,0.25);
+  }
 }
