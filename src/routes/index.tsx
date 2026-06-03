@@ -6,9 +6,10 @@ import { SiteLayout } from "@/components/SiteLayout";
 import {
   Leaf, Sprout, Wheat,
   ShieldCheck, Globe2, Truck, BadgeCheck,
-  ArrowRight, Pill, Stethoscope,
+  ArrowRight, Sun, Tractor,
 } from "lucide-react";
-import heroImg from "@/assets/hero-farms.jpg";
+import heroImg from "@/assets/farm-hero.jpg";
+import logo from "@/assets/real-farms-logo.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -77,22 +78,24 @@ function Index() {
       <section className="relative isolate overflow-hidden">
         <img
           src={heroImg}
-          alt="Sunrise over green farms with forest backdrop"
+          alt="Red barn at sunrise over rolling green farmland"
           width={1920}
           height={1080}
           className="absolute inset-0 h-full w-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-primary/90 via-primary/65 to-primary/95" />
+        <div className="absolute inset-0 bg-gradient-to-br from-primary/85 via-primary/40 to-background/10" />
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
         {/* Floating leaves */}
         <Leaf className="absolute left-[8%] top-[28%] h-8 w-8 text-leaf/80 animate-float-leaf" style={{ animationDelay: "0s" }} />
         <Leaf className="absolute right-[12%] top-[40%] h-6 w-6 text-leaf/80 animate-float-leaf" style={{ animationDelay: "1.5s" }} />
-        <Pill className="absolute right-[6%] bottom-[22%] h-9 w-9 text-leaf/80 animate-wheat" />
+        <Wheat className="absolute right-[6%] bottom-[22%] h-10 w-10 text-wheat animate-wheat" />
         <Sprout className="absolute left-[14%] bottom-[18%] h-7 w-7 text-leaf animate-float-leaf" style={{ animationDelay: "3s" }} />
-        <Stethoscope className="absolute left-[42%] top-[18%] h-6 w-6 text-wheat/70 animate-float-leaf" style={{ animationDelay: "2s" }} />
+        <Sun className="absolute left-[42%] top-[14%] h-7 w-7 text-wheat animate-float-leaf" style={{ animationDelay: "2s" }} />
 
         <div className="relative mx-auto flex min-h-[88svh] max-w-7xl flex-col justify-center px-6 pt-20 pb-24">
+          <img src={logo.url} alt="The Real Farms" width={120} height={120} className="mb-6 h-28 w-28 rounded-full object-cover ring-4 ring-wheat/70 shadow-2xl animate-pop-in" />
           <span className="inline-flex w-fit items-center gap-2 rounded-full border border-leaf/40 bg-primary-foreground/5 px-4 py-1.5 text-xs uppercase tracking-[0.25em] text-leaf backdrop-blur">
-            <span className="h-1.5 w-1.5 rounded-full bg-leaf" /> Est. 50+ Years
+            <span className="h-1.5 w-1.5 rounded-full bg-wheat" /> Est. 1972 · 50+ Years of Farming
           </span>
           <h1 className="mt-6 max-w-4xl font-display text-5xl font-semibold leading-[1.05] text-balance text-primary-foreground md:text-7xl lg:text-[5.5rem]">
             From Farm to <em className="not-italic text-leaf">Global Markets</em>, Naturally.
