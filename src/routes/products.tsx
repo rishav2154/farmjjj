@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
-import { Milk, Sprout, Wheat, Droplets, Flame, Snowflake, ArrowRight, Stethoscope } from "lucide-react";
+import { Milk, Sprout, Wheat, Droplets, Flame, Snowflake, ArrowRight, Stethoscope, MapPin, Phone, Mail, Building2, Truck } from "lucide-react";
 
 export const Route = createFileRoute("/products")({
   head: () => ({
@@ -68,6 +68,78 @@ function ProductsPage() {
             {["Importers", "Distributors", "Wholesalers", "Food Manufacturers", "Retail Chains", "Hospitality"].map((c) => (
               <div key={c} className="lift rounded-xl border border-border bg-card px-4 py-5 text-center text-sm font-medium">{c}</div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="relative overflow-hidden py-20">
+        <div className="bg-orb-3d" aria-hidden />
+        <div className="relative mx-auto max-w-7xl px-6">
+          <span className="text-xs uppercase tracking-[0.25em] text-earth">How to buy</span>
+          <h2 className="mt-3 font-display text-3xl font-semibold md:text-4xl">Visit us or request a quote.</h2>
+          <p className="mt-2 max-w-2xl text-muted-foreground">Come see the farm, meet the team, or reach out for pricing and samples.</p>
+
+          <div className="mt-10 grid gap-6 md:grid-cols-3">
+            <div className="lift rounded-2xl border border-border bg-card p-6 perspective-1000">
+              <div className="preserve-3d transition-transform duration-500 hover:[transform:rotateX(4deg)_rotateY(-3deg)]">
+                <div className="grid h-12 w-12 place-items-center rounded-xl bg-leaf/20 text-primary">
+                  <Building2 className="h-6 w-6" />
+                </div>
+                <h3 className="mt-4 font-display text-xl font-semibold">Registered Office</h3>
+                <div className="mt-2 space-y-1 text-sm text-muted-foreground leading-relaxed">
+                  <p>THE REAL FARMS</p>
+                  <p>Plot No. 45, Agro Industrial Zone</p>
+                  <p>Near Rajkot Highway, Bhavnagar Road</p>
+                  <p>Rajkot – 360 003, Gujarat, India</p>
+                </div>
+                <div className="mt-4 flex items-center gap-2 text-sm text-primary">
+                  <MapPin className="h-4 w-4" />
+                  <span>GST: 24AABCT1234A1Z5</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="lift rounded-2xl border border-border bg-card p-6 perspective-1000">
+              <div className="preserve-3d transition-transform duration-500 hover:[transform:rotateX(4deg)_rotateY(-3deg)]">
+                <div className="grid h-12 w-12 place-items-center rounded-xl bg-leaf/20 text-primary">
+                  <Truck className="h-6 w-6" />
+                </div>
+                <h3 className="mt-4 font-display text-xl font-semibold">Processing & Warehouse</h3>
+                <div className="mt-2 space-y-1 text-sm text-muted-foreground leading-relaxed">
+                  <p>THE REAL FARMS</p>
+                  <p>Gate No. 7, Survey No. 128/3</p>
+                  <p>Kalavad Road, Dhoraji Taluka</p>
+                  <p>Rajkot – 360 410, Gujarat, India</p>
+                </div>
+                <div className="mt-4 flex items-center gap-2 text-sm text-primary">
+                  <MapPin className="h-4 w-4" />
+                  <span>FSSAI License: 10020031000045</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="lift rounded-2xl border border-border bg-card p-6 perspective-1000">
+              <div className="preserve-3d transition-transform duration-500 hover:[transform:rotateX(4deg)_rotateY(-3deg)]">
+                <div className="grid h-12 w-12 place-items-center rounded-xl bg-leaf/20 text-primary">
+                  <Phone className="h-6 w-6" />
+                </div>
+                <h3 className="mt-4 font-display text-xl font-semibold">Get in Touch</h3>
+                <div className="mt-2 space-y-3 text-sm text-muted-foreground leading-relaxed">
+                  <a href="tel:+919000000000" className="flex items-center gap-2 hover:text-primary transition-colors">
+                    <Phone className="h-4 w-4 text-primary" /> +91 90000 00000
+                  </a>
+                  <a href="mailto:info@therealfarms.com" className="flex items-center gap-2 hover:text-primary transition-colors">
+                    <Mail className="h-4 w-4 text-primary" /> info@therealfarms.com
+                  </a>
+                  <p className="flex items-center gap-2">
+                    <MapPin className="h-4 w-4 text-primary shrink-0" /> Exports to 23+ countries
+                  </p>
+                </div>
+                <Link to="/contact" className="mt-4 inline-flex items-center gap-2 text-sm font-medium text-primary hover:gap-3 transition-all">
+                  Request a quote <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+            </div>
           </div>
         </div>
       </section>

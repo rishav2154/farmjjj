@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { Button } from "@/components/ui/button";
-import { Mail, Phone, MapPin, MessageCircle, Globe2 } from "lucide-react";
+import { Mail, Phone, MapPin, MessageCircle, Globe2, Building2, Clock, Truck } from "lucide-react";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -20,6 +20,29 @@ const channels = [
   { icon: Phone, k: "Direct call", v: "+91 90000 00000", href: "tel:+919000000000" },
   { icon: MessageCircle, k: "WhatsApp", v: "Quick inquiry chat", href: "#" },
   { icon: Globe2, k: "Export desk", v: "Worldwide shipments", href: "#" },
+];
+
+const addresses = [
+  {
+    type: "Registered Office",
+    icon: Building2,
+    lines: [
+      "THE REAL FARMS",
+      "Plot No. 45, Agro Industrial Zone",
+      "Near Rajkot Highway, Bhavnagar Road",
+      "Rajkot – 360 003, Gujarat, India",
+    ],
+  },
+  {
+    type: "Processing & Warehouse",
+    icon: Truck,
+    lines: [
+      "THE REAL FARMS",
+      "Gate No. 7, Survey No. 128/3",
+      "Kalavad Road, Dhoraji Taluka",
+      "Rajkot – 360 410, Gujarat, India",
+    ],
+  },
 ];
 
 function ContactPage() {
@@ -54,6 +77,45 @@ function ContactPage() {
 
             <div className="mt-8 inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-2 text-sm text-muted-foreground">
               <MapPin className="h-4 w-4 text-primary" /> Exporting from India to 23+ countries
+            </div>
+
+            <div className="mt-12 grid gap-6 sm:grid-cols-2">
+              {addresses.map((addr) => (
+                <div key={addr.type} className="lift rounded-2xl border border-border bg-card p-6 perspective-1000">
+                  <div className="preserve-3d transition-transform duration-500 hover:[transform:rotateX(4deg)_rotateY(-3deg)]">
+                    <div className="flex items-center gap-3">
+                      <span className="grid h-10 w-10 place-items-center rounded-lg bg-leaf/20 text-primary">
+                        <addr.icon className="h-5 w-5" />
+                      </span>
+                      <div className="text-xs font-semibold uppercase tracking-widest text-primary">{addr.type}</div>
+                    </div>
+                    <div className="mt-4 space-y-1 text-sm text-muted-foreground leading-relaxed">
+                      {addr.lines.map((line) => (
+                        <div key={line}>{line}</div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-8 rounded-2xl border border-border bg-card p-6">
+              <div className="flex items-center gap-3">
+                <span className="grid h-10 w-10 place-items-center rounded-lg bg-leaf/20 text-primary">
+                  <Clock className="h-5 w-5" />
+                </span>
+                <div className="text-xs font-semibold uppercase tracking-widest text-primary">Office Hours</div>
+              </div>
+              <div className="mt-4 grid gap-3 sm:grid-cols-2 text-sm text-muted-foreground">
+                <div className="flex items-center justify-between rounded-lg bg-secondary/40 px-4 py-3">
+                  <span>Monday – Saturday</span>
+                  <span className="font-medium text-foreground">09:00 – 18:00 IST</span>
+                </div>
+                <div className="flex items-center justify-between rounded-lg bg-secondary/40 px-4 py-3">
+                  <span>Sunday</span>
+                  <span className="font-medium text-foreground">Closed</span>
+                </div>
+              </div>
             </div>
           </div>
 
