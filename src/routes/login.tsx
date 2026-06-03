@@ -2,13 +2,14 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { Button } from "@/components/ui/button";
 import { useState } from "react";
-import { Leaf, Plus, ShieldCheck, Mail, Phone, KeyRound } from "lucide-react";
+import { ShieldCheck, Mail, Phone, KeyRound } from "lucide-react";
+import logo from "@/assets/real-farms-logo.asset.json";
 
 export const Route = createFileRoute("/login")({
   head: () => ({
     meta: [
-      { title: "Login — Patient / Buyer Portal | The Real Farms" },
-      { name: "description", content: "Secure login for buyers and patients. Track orders, view invoices and shipment status." },
+      { title: "Login — Buyer Portal | The Real Farms" },
+      { name: "description", content: "Secure login for buyers and farm partners. Track orders, view invoices and shipment status." },
     ],
   }),
   component: LoginPage,
@@ -30,10 +31,7 @@ function LoginPage() {
             <div className="perspective-1000">
               <div className="preserve-3d rounded-3xl bg-hero-gradient p-10 text-primary-foreground shadow-2xl [transform:rotateY(-6deg)_rotateX(4deg)]">
                 <div className="flex items-center gap-3">
-                  <span className="relative grid h-12 w-12 place-items-center rounded-xl bg-primary-foreground/15">
-                    <Leaf className="h-6 w-6 text-leaf" />
-                    <Plus className="absolute -right-1 -top-1 h-4 w-4 rounded-full bg-cross p-0.5 text-cross-foreground" />
-                  </span>
+                  <img src={logo.url} alt="The Real Farms" width={56} height={56} className="h-14 w-14 rounded-full object-cover ring-2 ring-wheat/70" />
                   <div>
                     <div className="font-display text-xl font-semibold">The Real Farms</div>
                     <div className="text-xs uppercase tracking-widest text-leaf">Secure portal</div>
@@ -61,7 +59,7 @@ function LoginPage() {
           <div className="lift relative rounded-3xl border border-border bg-card/95 p-8 shadow-xl backdrop-blur md:p-10">
             <div className="flex items-center justify-between">
               <div>
-                <h1 className="font-display text-3xl font-semibold">Patient / Buyer Login</h1>
+                <h1 className="font-display text-3xl font-semibold">Buyer Login</h1>
                 <p className="mt-1 text-sm text-muted-foreground">Access your tracking dashboard.</p>
               </div>
               <span className="grid h-10 w-10 place-items-center rounded-full bg-leaf/20 text-primary">

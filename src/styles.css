@@ -73,32 +73,32 @@
 
 :root {
   --radius: 0.75rem;
-  /* Pharmacy white with subtle green tint */
-  --background: oklch(0.985 0.012 148);
-  --foreground: oklch(0.22 0.05 150);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.22 0.05 150);
+  /* Cream parchment background — like the logo banner */
+  --background: oklch(0.975 0.022 92);
+  --foreground: oklch(0.20 0.05 150);
+  --card: oklch(0.995 0.012 92);
+  --card-foreground: oklch(0.20 0.05 150);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.22 0.05 150);
-  /* Dark medical green */
-  --primary: oklch(0.36 0.12 152);
-  --primary-foreground: oklch(0.99 0.005 145);
-  /* Light/leaf green */
-  --leaf: oklch(0.70 0.17 148);
-  --secondary: oklch(0.94 0.05 148);
-  --secondary-foreground: oklch(0.26 0.09 152);
-  --muted: oklch(0.95 0.03 148);
-  --muted-foreground: oklch(0.42 0.04 150);
-  --accent: oklch(0.85 0.10 148);
-  --accent-foreground: oklch(0.22 0.07 152);
-  /* Honey-gold accent (replaces former red wheat) */
-  --wheat: oklch(0.78 0.14 95);
-  --wheat-foreground: oklch(0.22 0.07 95);
-  /* True medical red cross — used sparingly */
-  --cross: oklch(0.60 0.22 25);
-  --cross-foreground: oklch(0.99 0.005 145);
-  /* Warm brown touch */
-  --earth: oklch(0.45 0.08 55);
+  --popover-foreground: oklch(0.20 0.05 150);
+  /* Deep forest green — primary logo green */
+  --primary: oklch(0.30 0.09 150);
+  --primary-foreground: oklch(0.985 0.015 92);
+  /* Bright leaf/field green */
+  --leaf: oklch(0.62 0.18 145);
+  --secondary: oklch(0.93 0.05 145);
+  --secondary-foreground: oklch(0.24 0.08 150);
+  --muted: oklch(0.94 0.03 92);
+  --muted-foreground: oklch(0.42 0.04 120);
+  --accent: oklch(0.84 0.12 95);
+  --accent-foreground: oklch(0.22 0.07 95);
+  /* Logo gold (wheat laurels) */
+  --wheat: oklch(0.78 0.15 85);
+  --wheat-foreground: oklch(0.22 0.08 85);
+  /* Barn red (used as accent only — barn, ribbon dots) */
+  --cross: oklch(0.52 0.19 32);
+  --cross-foreground: oklch(0.99 0.005 92);
+  /* Warm earth brown */
+  --earth: oklch(0.42 0.09 55);
   --destructive: oklch(0.58 0.23 27);
   --destructive-foreground: oklch(0.984 0.003 247.858);
   --border: oklch(0.88 0.03 148);
@@ -120,27 +120,27 @@
 }
 
 .dark {
-  /* Dark pharmacy — deep forest */
-  --background: oklch(0.16 0.04 152);
-  --foreground: oklch(0.96 0.02 148);
-  --card: oklch(0.21 0.05 152);
-  --card-foreground: oklch(0.96 0.02 148);
-  --popover: oklch(0.21 0.05 152);
-  --popover-foreground: oklch(0.96 0.02 148);
-  --primary: oklch(0.72 0.17 148);
-  --primary-foreground: oklch(0.16 0.05 152);
-  --leaf: oklch(0.78 0.18 148);
-  --secondary: oklch(0.26 0.06 152);
-  --secondary-foreground: oklch(0.96 0.02 148);
-  --muted: oklch(0.25 0.05 152);
-  --muted-foreground: oklch(0.75 0.03 148);
-  --accent: oklch(0.32 0.08 152);
-  --accent-foreground: oklch(0.96 0.02 148);
-  --wheat: oklch(0.82 0.15 95);
-  --wheat-foreground: oklch(0.20 0.08 95);
-  --cross: oklch(0.65 0.22 25);
-  --cross-foreground: oklch(0.99 0.005 145);
-  --earth: oklch(0.65 0.10 55);
+  /* Night farm — deep forest */
+  --background: oklch(0.18 0.04 150);
+  --foreground: oklch(0.96 0.02 92);
+  --card: oklch(0.23 0.05 150);
+  --card-foreground: oklch(0.96 0.02 92);
+  --popover: oklch(0.23 0.05 150);
+  --popover-foreground: oklch(0.96 0.02 92);
+  --primary: oklch(0.72 0.17 145);
+  --primary-foreground: oklch(0.16 0.05 150);
+  --leaf: oklch(0.78 0.18 145);
+  --secondary: oklch(0.26 0.06 150);
+  --secondary-foreground: oklch(0.96 0.02 92);
+  --muted: oklch(0.25 0.05 150);
+  --muted-foreground: oklch(0.78 0.04 92);
+  --accent: oklch(0.34 0.09 150);
+  --accent-foreground: oklch(0.96 0.02 92);
+  --wheat: oklch(0.84 0.15 85);
+  --wheat-foreground: oklch(0.20 0.08 85);
+  --cross: oklch(0.58 0.19 32);
+  --cross-foreground: oklch(0.99 0.005 92);
+  --earth: oklch(0.68 0.10 55);
   --destructive: oklch(0.65 0.22 25);
   --destructive-foreground: oklch(0.99 0.005 145);
   --border: oklch(1 0 0 / 12%);
@@ -180,24 +180,24 @@
 
 @layer utilities {
   .bg-hero-gradient {
-    background-image: linear-gradient(135deg, oklch(0.24 0.09 152) 0%, oklch(0.38 0.13 152) 55%, oklch(0.28 0.10 152) 100%);
+    background-image: linear-gradient(135deg, oklch(0.22 0.08 150) 0%, oklch(0.34 0.11 148) 50%, oklch(0.20 0.07 150) 100%);
   }
 
-  /* Pharmacy plus-sign + pill pattern background */
-  .bg-pharmacy {
+  /* Farmhouse pattern — wheat stalks + leaves on cream parchment */
+  .bg-pharmacy { /* keep class name to avoid breaking refs */
     background-color: var(--background);
     background-image:
-      radial-gradient(circle at 20% 30%, color-mix(in oklab, var(--leaf) 18%, transparent), transparent 50%),
-      radial-gradient(circle at 80% 70%, color-mix(in oklab, var(--primary) 16%, transparent), transparent 55%),
-      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'><g fill='none' stroke='%23166534' stroke-opacity='0.08' stroke-width='1.5'><path d='M30 18v24M18 30h24'/><rect x='8' y='8' width='10' height='4' rx='2'/><rect x='42' y='48' width='10' height='4' rx='2' transform='rotate(45 47 50)'/></g></svg>");
-    background-size: auto, auto, 60px 60px;
+      radial-gradient(circle at 18% 22%, color-mix(in oklab, var(--leaf) 22%, transparent), transparent 55%),
+      radial-gradient(circle at 82% 78%, color-mix(in oklab, var(--wheat) 28%, transparent), transparent 55%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'><g fill='none' stroke='%23355e3b' stroke-opacity='0.10' stroke-width='1.4'><path d='M20 60c0-12 6-22 0-40' /><path d='M20 40c4-2 8-2 10 1' /><path d='M20 32c-4-2-8-2-10 1' /><path d='M20 24c4-2 8-2 10 1' /><path d='M60 70c0-14-6-26 0-44'/><path d='M60 50c4-2 8-2 10 1'/><path d='M60 42c-4-2-8-2-10 1'/></g></svg>");
+    background-size: auto, auto, 80px 80px;
   }
   .dark .bg-pharmacy {
     background-image:
-      radial-gradient(circle at 20% 30%, color-mix(in oklab, var(--leaf) 14%, transparent), transparent 50%),
-      radial-gradient(circle at 80% 70%, color-mix(in oklab, var(--primary) 24%, transparent), transparent 55%),
-      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'><g fill='none' stroke='%234ade80' stroke-opacity='0.10' stroke-width='1.5'><path d='M30 18v24M18 30h24'/><rect x='8' y='8' width='10' height='4' rx='2'/><rect x='42' y='48' width='10' height='4' rx='2' transform='rotate(45 47 50)'/></g></svg>");
-    background-size: auto, auto, 60px 60px;
+      radial-gradient(circle at 18% 22%, color-mix(in oklab, var(--leaf) 16%, transparent), transparent 55%),
+      radial-gradient(circle at 82% 78%, color-mix(in oklab, var(--wheat) 18%, transparent), transparent 55%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'><g fill='none' stroke='%23c9a84c' stroke-opacity='0.10' stroke-width='1.4'><path d='M20 60c0-12 6-22 0-40' /><path d='M20 40c4-2 8-2 10 1' /><path d='M20 32c-4-2-8-2-10 1' /><path d='M20 24c4-2 8-2 10 1' /></g></svg>");
+    background-size: auto, auto, 80px 80px;
   }
 
   /* 3D floating orb backdrop */

@@ -2,6 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { Button } from "@/components/ui/button";
 import { Leaf, Sprout, ShieldCheck, Globe2, BadgeCheck, Truck, Heart, Award } from "lucide-react";
+import ownerImg from "@/assets/owner-portrait.jpg";
+import logo from "@/assets/real-farms-logo.asset.json";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -36,16 +38,63 @@ function AboutPage() {
     <SiteLayout>
       <section className="relative overflow-hidden">
         <div className="bg-orb-3d" aria-hidden />
-        <div className="relative mx-auto max-w-7xl px-6 pt-20 pb-16">
-          <span className="text-xs uppercase tracking-[0.25em] text-earth">Who we are</span>
-          <h1 className="mt-3 max-w-3xl font-display text-5xl font-semibold leading-[1.05] md:text-7xl">
-            Cultivating excellence for <em className="not-italic text-primary">over half a century.</em>
-          </h1>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-            The Real Farms began as a family of farmers and grew into a global agricultural exporter.
-            We source directly from farms, ensuring freshness, traceability and quality at every stage —
-            from soil to shipping container.
-          </p>
+        <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-6 pt-20 pb-16 lg:grid-cols-[1.2fr_1fr]">
+          <div>
+            <span className="text-xs uppercase tracking-[0.25em] text-earth">Who we are</span>
+            <h1 className="mt-3 font-display text-5xl font-semibold leading-[1.05] md:text-7xl">
+              Cultivating excellence for <em className="not-italic text-primary">over half a century.</em>
+            </h1>
+            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
+              The Real Farms began as a family of farmers in 1972 and grew into a global agricultural exporter.
+              We source directly from farms, ensuring freshness, traceability and quality at every stage —
+              from soil to shipping container.
+            </p>
+          </div>
+          <div className="relative perspective-1000 mx-auto">
+            <img src={logo.url} alt="The Real Farms logo" width={420} height={420} loading="lazy"
+              className="preserve-3d h-72 w-72 rounded-full object-cover ring-8 ring-wheat/60 shadow-2xl transition-transform duration-700 hover:[transform:rotateY(-12deg)_rotateX(6deg)_scale(1.05)] md:h-96 md:w-96" />
+            <div className="absolute -inset-6 -z-10 rounded-full bg-gradient-to-tr from-leaf/30 via-wheat/30 to-primary/20 blur-2xl" aria-hidden />
+          </div>
+        </div>
+      </section>
+
+      {/* Founder / Owner showcase */}
+      <section className="relative py-24">
+        <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 lg:grid-cols-2">
+          <div className="perspective-1000">
+            <div className="preserve-3d relative overflow-hidden rounded-3xl border border-border bg-card shadow-2xl transition-transform duration-700 hover:[transform:rotateY(8deg)_rotateX(-4deg)]">
+              <img src={ownerImg} alt="Founder of The Real Farms standing in the family fields" width={1024} height={1024} loading="lazy" className="h-[28rem] w-full object-cover" />
+              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-primary/90 to-transparent p-6 text-primary-foreground">
+                <div className="font-display text-2xl font-semibold">Shri R. Patel</div>
+                <div className="text-xs uppercase tracking-widest text-leaf">Founder · Third-generation farmer</div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <span className="text-xs uppercase tracking-[0.25em] text-earth">Meet the owner</span>
+            <h2 className="mt-3 font-display text-4xl font-semibold leading-tight md:text-5xl">
+              "Every container carries <em className="not-italic text-primary">our family name.</em>"
+            </h2>
+            <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
+              Three generations ago, my grandfather planted the first cooperative fields with five neighbouring families.
+              Today those same families — and dozens more — supply our buyers in 23 countries.
+              I still walk the rows myself before every export.
+            </p>
+            <div className="mt-8 grid grid-cols-3 gap-4">
+              <div className="lift rounded-xl border border-border bg-card p-4 text-center">
+                <div className="font-display text-2xl font-bold text-primary">3rd</div>
+                <div className="mt-1 text-xs uppercase tracking-widest text-muted-foreground">Generation</div>
+              </div>
+              <div className="lift rounded-xl border border-border bg-card p-4 text-center">
+                <div className="font-display text-2xl font-bold text-wheat">1972</div>
+                <div className="mt-1 text-xs uppercase tracking-widest text-muted-foreground">Established</div>
+              </div>
+              <div className="lift rounded-xl border border-border bg-card p-4 text-center">
+                <div className="font-display text-2xl font-bold text-earth">50+</div>
+                <div className="mt-1 text-xs uppercase tracking-widest text-muted-foreground">Farm families</div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
