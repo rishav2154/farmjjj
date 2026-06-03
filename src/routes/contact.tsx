@@ -22,6 +22,29 @@ const channels = [
   { icon: Globe2, k: "Export desk", v: "Worldwide shipments", href: "#" },
 ];
 
+const addresses = [
+  {
+    type: "Registered Office",
+    icon: Building2,
+    lines: [
+      "THE REAL FARMS",
+      "Plot No. 45, Agro Industrial Zone",
+      "Near Rajkot Highway, Bhavnagar Road",
+      "Rajkot – 360 003, Gujarat, India",
+    ],
+  },
+  {
+    type: "Processing & Warehouse",
+    icon: Truck,
+    lines: [
+      "THE REAL FARMS",
+      "Gate No. 7, Survey No. 128/3",
+      "Kalavad Road, Dhoraji Taluka",
+      "Rajkot – 360 410, Gujarat, India",
+    ],
+  },
+];
+
 function ContactPage() {
   return (
     <SiteLayout>
