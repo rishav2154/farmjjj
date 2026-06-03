@@ -120,27 +120,27 @@
 }
 
 .dark {
-  /* Dark pharmacy — deep forest */
-  --background: oklch(0.16 0.04 152);
-  --foreground: oklch(0.96 0.02 148);
-  --card: oklch(0.21 0.05 152);
-  --card-foreground: oklch(0.96 0.02 148);
-  --popover: oklch(0.21 0.05 152);
-  --popover-foreground: oklch(0.96 0.02 148);
-  --primary: oklch(0.72 0.17 148);
-  --primary-foreground: oklch(0.16 0.05 152);
-  --leaf: oklch(0.78 0.18 148);
-  --secondary: oklch(0.26 0.06 152);
-  --secondary-foreground: oklch(0.96 0.02 148);
-  --muted: oklch(0.25 0.05 152);
-  --muted-foreground: oklch(0.75 0.03 148);
-  --accent: oklch(0.32 0.08 152);
-  --accent-foreground: oklch(0.96 0.02 148);
-  --wheat: oklch(0.82 0.15 95);
-  --wheat-foreground: oklch(0.20 0.08 95);
-  --cross: oklch(0.65 0.22 25);
-  --cross-foreground: oklch(0.99 0.005 145);
-  --earth: oklch(0.65 0.10 55);
+  /* Night farm — deep forest */
+  --background: oklch(0.18 0.04 150);
+  --foreground: oklch(0.96 0.02 92);
+  --card: oklch(0.23 0.05 150);
+  --card-foreground: oklch(0.96 0.02 92);
+  --popover: oklch(0.23 0.05 150);
+  --popover-foreground: oklch(0.96 0.02 92);
+  --primary: oklch(0.72 0.17 145);
+  --primary-foreground: oklch(0.16 0.05 150);
+  --leaf: oklch(0.78 0.18 145);
+  --secondary: oklch(0.26 0.06 150);
+  --secondary-foreground: oklch(0.96 0.02 92);
+  --muted: oklch(0.25 0.05 150);
+  --muted-foreground: oklch(0.78 0.04 92);
+  --accent: oklch(0.34 0.09 150);
+  --accent-foreground: oklch(0.96 0.02 92);
+  --wheat: oklch(0.84 0.15 85);
+  --wheat-foreground: oklch(0.20 0.08 85);
+  --cross: oklch(0.58 0.19 32);
+  --cross-foreground: oklch(0.99 0.005 92);
+  --earth: oklch(0.68 0.10 55);
   --destructive: oklch(0.65 0.22 25);
   --destructive-foreground: oklch(0.99 0.005 145);
   --border: oklch(1 0 0 / 12%);
