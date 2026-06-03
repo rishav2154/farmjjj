@@ -78,6 +78,45 @@ function ContactPage() {
             <div className="mt-8 inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-2 text-sm text-muted-foreground">
               <MapPin className="h-4 w-4 text-primary" /> Exporting from India to 23+ countries
             </div>
+
+            <div className="mt-12 grid gap-6 sm:grid-cols-2">
+              {addresses.map((addr) => (
+                <div key={addr.type} className="lift rounded-2xl border border-border bg-card p-6 perspective-1000">
+                  <div className="preserve-3d transition-transform duration-500 hover:[transform:rotateX(4deg)_rotateY(-3deg)]">
+                    <div className="flex items-center gap-3">
+                      <span className="grid h-10 w-10 place-items-center rounded-lg bg-leaf/20 text-primary">
+                        <addr.icon className="h-5 w-5" />
+                      </span>
+                      <div className="text-xs font-semibold uppercase tracking-widest text-primary">{addr.type}</div>
+                    </div>
+                    <div className="mt-4 space-y-1 text-sm text-muted-foreground leading-relaxed">
+                      {addr.lines.map((line) => (
+                        <div key={line}>{line}</div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-8 rounded-2xl border border-border bg-card p-6">
+              <div className="flex items-center gap-3">
+                <span className="grid h-10 w-10 place-items-center rounded-lg bg-leaf/20 text-primary">
+                  <Clock className="h-5 w-5" />
+                </span>
+                <div className="text-xs font-semibold uppercase tracking-widest text-primary">Office Hours</div>
+              </div>
+              <div className="mt-4 grid gap-3 sm:grid-cols-2 text-sm text-muted-foreground">
+                <div className="flex items-center justify-between rounded-lg bg-secondary/40 px-4 py-3">
+                  <span>Monday – Saturday</span>
+                  <span className="font-medium text-foreground">09:00 – 18:00 IST</span>
+                </div>
+                <div className="flex items-center justify-between rounded-lg bg-secondary/40 px-4 py-3">
+                  <span>Sunday</span>
+                  <span className="font-medium text-foreground">Closed</span>
+                </div>
+              </div>
+            </div>
           </div>
 
           <form onSubmit={(e) => e.preventDefault()} className="lift rounded-3xl border border-border bg-card/95 p-8 shadow-xl backdrop-blur md:p-10">
