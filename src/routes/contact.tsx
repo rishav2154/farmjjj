@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { Button } from "@/components/ui/button";
-import { Mail, Phone, MapPin, MessageCircle, Globe2 } from "lucide-react";
+import { Mail, Phone, MapPin, MessageCircle, Globe2, Building2, Clock, Truck } from "lucide-react";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
