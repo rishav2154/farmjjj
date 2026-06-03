@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
-import { Milk, Sprout, Wheat, Droplets, Flame, Snowflake, ArrowRight } from "lucide-react";
+import { Milk, Sprout, Wheat, Droplets, Flame, Snowflake, ArrowRight, Stethoscope } from "lucide-react";
 
 export const Route = createFileRoute("/products")({
   head: () => ({
@@ -16,11 +16,12 @@ export const Route = createFileRoute("/products")({
 
 const products = [
   { icon: Milk, name: "Dairy Products", desc: "Skimmed & full cream milk powder, butter, ghee, cheese, whey." },
-  { icon: Sprout, name: "Plant-Based Produce", desc: "Farm-fresh fruits, vegetables and organic seasonal produce." },
+  { icon: Sprout, name: "Farm-Fresh Produce", desc: "Hand-picked seasonal fruits, vegetables and organic greens." },
   { icon: Wheat, name: "Cereals & Grains", desc: "Wheat, rice, maize, barley, millet, sorghum and oats." },
-  { icon: Droplets, name: "Vegetable Oils", desc: "Sunflower, soybean, mustard, groundnut, sesame and palm oil." },
+  { icon: Droplets, name: "Cold-Pressed Oils", desc: "Sunflower, mustard, groundnut, sesame and coconut oils." },
   { icon: Flame, name: "Spices", desc: "Turmeric, cumin, coriander, chilli, pepper, cardamom and more." },
-  { icon: Snowflake, name: "Dehydrated Products", desc: "Onion, garlic and ginger flakes, powder, granules, minced." },
+  { icon: Snowflake, name: "Dehydrated Harvest", desc: "Sun-dried onion, garlic and ginger flakes, powders and granules." },
+  { icon: Stethoscope, name: "Animal Wellness", desc: "Livestock & poultry veterinary medicines, supplements and feed-grade additives." },
 ];
 
 function ProductsPage() {
