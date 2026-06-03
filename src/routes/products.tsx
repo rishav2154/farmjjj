@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
-import { Milk, Sprout, Wheat, Droplets, Flame, Snowflake, ArrowRight, Stethoscope } from "lucide-react";
+import { Milk, Sprout, Wheat, Droplets, Flame, Snowflake, ArrowRight, Stethoscope, MapPin, Phone, Mail, Building2, Truck } from "lucide-react";
 
 export const Route = createFileRoute("/products")({
   head: () => ({
