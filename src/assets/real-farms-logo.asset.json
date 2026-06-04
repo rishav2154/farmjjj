@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "asset_id": "bbe5d62c-3f37-4b0c-b361-cc0170e4577e",
+  "asset_id": "c7cede41-ab78-4766-a037-4cd0b3fcbf7b",
   "project_id": "0ba61a41-41d7-437c-b0b1-45328979973f",
-  "url": "/__l5e/assets-v1/bbe5d62c-3f37-4b0c-b361-cc0170e4577e/real-farms-logo-original.jpeg",
-  "r2_key": "a/v1/0ba61a41-41d7-437c-b0b1-45328979973f/bbe5d62c-3f37-4b0c-b361-cc0170e4577e/real-farms-logo-original.jpeg",
-  "original_filename": "real-farms-logo-original.jpeg",
-  "size": 423167,
-  "content_type": "image/jpeg",
-  "created_at": "2026-06-04T06:22:02Z"
+  "url": "/__l5e/assets-v1/c7cede41-ab78-4766-a037-4cd0b3fcbf7b/real-farms-logo-transparent.png",
+  "r2_key": "a/v1/0ba61a41-41d7-437c-b0b1-45328979973f/c7cede41-ab78-4766-a037-4cd0b3fcbf7b/real-farms-logo-transparent.png",
+  "original_filename": "real-farms-logo-transparent.png",
+  "size": 1636509,
+  "content_type": "image/png",
+  "created_at": "2026-06-04T06:24:13Z"
 }
