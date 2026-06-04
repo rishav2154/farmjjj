@@ -22,7 +22,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       <header className="sticky top-0 z-40 border-b border-border/60 bg-background/80 backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-6 py-3">
           <Link to="/" className="flex items-center gap-2">
-            <img src={logo.url} alt="The Real Farms logo" width={44} height={44} className="h-11 w-11 rounded-full object-cover ring-2 ring-wheat/60 shadow-md transition-transform hover:scale-110 hover:rotate-6" />
+            <img src={logo.url} alt="The Real Farms logo" width={56} height={56} className="h-14 w-14 object-contain drop-shadow-[0_4px_10px_rgba(0,0,0,0.25)] transition-transform hover:scale-110 hover:-rotate-3" />
             <span className="font-display text-base font-semibold tracking-tight">The Real Farms</span>
           </Link>
           <nav className="hidden items-center gap-6 text-sm font-medium md:flex">
@@ -54,7 +54,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       <footer className="relative z-10 border-t border-border bg-card/80 py-10 backdrop-blur">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-6 md:flex-row">
           <div className="flex items-center gap-2">
-            <img src={logo.url} alt="The Real Farms" width={36} height={36} className="h-9 w-9 rounded-full object-cover ring-2 ring-wheat/60" />
+            <img src={logo.url} alt="The Real Farms" width={44} height={44} className="h-11 w-11 object-contain drop-shadow-[0_3px_8px_rgba(0,0,0,0.25)]" />
             <span className="font-display text-base font-semibold">The Real Farms</span>
           </div>
           <p className="text-sm italic text-muted-foreground">"Growing Trust, Delivering Quality Worldwide."</p>

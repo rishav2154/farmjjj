@@ -31,7 +31,7 @@ function LoginPage() {
             <div className="perspective-1000">
               <div className="preserve-3d rounded-3xl bg-hero-gradient p-10 text-primary-foreground shadow-2xl [transform:rotateY(-6deg)_rotateX(4deg)]">
                 <div className="flex items-center gap-3">
-                  <img src={logo.url} alt="The Real Farms" width={56} height={56} className="h-14 w-14 rounded-full object-cover ring-2 ring-wheat/70" />
+                  <img src={logo.url} alt="The Real Farms" width={72} height={72} className="h-16 w-16 object-contain drop-shadow-[0_4px_10px_rgba(0,0,0,0.25)]" />
                   <div>
                     <div className="font-display text-xl font-semibold">The Real Farms</div>
                     <div className="text-xs uppercase tracking-widest text-leaf">Secure portal</div>
