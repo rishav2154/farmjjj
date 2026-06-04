@@ -93,7 +93,7 @@ function Index() {
         <Sun className="absolute left-[42%] top-[14%] h-7 w-7 text-wheat animate-float-leaf" style={{ animationDelay: "2s" }} />
 
         <div className="relative mx-auto flex min-h-[88svh] max-w-7xl flex-col justify-center px-6 pt-20 pb-24">
-          <img src={logo.url} alt="The Real Farms" width={120} height={120} className="mb-6 h-28 w-28 rounded-full object-cover ring-4 ring-wheat/70 shadow-2xl animate-pop-in" />
+          <img src={logo.url} alt="The Real Farms" width={180} height={180} className="mb-6 h-40 w-40 object-contain drop-shadow-[0_18px_30px_rgba(0,0,0,0.45)] animate-pop-in transition-transform duration-700 hover:scale-105 hover:-rotate-2" />
           <span className="inline-flex w-fit items-center gap-2 rounded-full border border-leaf/40 bg-primary-foreground/5 px-4 py-1.5 text-xs uppercase tracking-[0.25em] text-leaf backdrop-blur">
             <span className="h-1.5 w-1.5 rounded-full bg-wheat" /> Est. 1972 · 50+ Years of Farming
           </span>

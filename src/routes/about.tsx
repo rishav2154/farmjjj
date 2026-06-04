@@ -51,8 +51,8 @@ function AboutPage() {
             </p>
           </div>
           <div className="relative perspective-1000 mx-auto">
-            <img src={logo.url} alt="The Real Farms logo" width={420} height={420} loading="lazy"
-              className="preserve-3d h-72 w-72 rounded-full object-cover ring-8 ring-wheat/60 shadow-2xl transition-transform duration-700 hover:[transform:rotateY(-12deg)_rotateX(6deg)_scale(1.05)] md:h-96 md:w-96" />
+            <img src={logo.url} alt="The Real Farms logo" width={520} height={520} loading="lazy"
+              className="preserve-3d h-80 w-80 object-contain drop-shadow-[0_20px_35px_rgba(0,0,0,0.35)] transition-transform duration-700 hover:[transform:rotateY(-12deg)_rotateX(6deg)_scale(1.05)] md:h-[28rem] md:w-[28rem]" />
             <div className="absolute -inset-6 -z-10 rounded-full bg-gradient-to-tr from-leaf/30 via-wheat/30 to-primary/20 blur-2xl" aria-hidden />
           </div>
         </div>
