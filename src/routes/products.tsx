@@ -125,11 +125,14 @@ function ProductsPage() {
                 </div>
                 <h3 className="mt-4 font-display text-xl font-semibold">Get in Touch</h3>
                 <div className="mt-2 space-y-3 text-sm text-muted-foreground leading-relaxed">
-                  <a href="tel:+919000000000" className="flex items-center gap-2 hover:text-primary transition-colors">
-                    <Phone className="h-4 w-4 text-primary" /> +91 90000 00000
+                  <a href="tel:+916352158758" className="flex items-center gap-2 hover:text-primary transition-colors">
+                    <Phone className="h-4 w-4 text-primary" /> +91 63521 58758
                   </a>
-                  <a href="mailto:info@therealfarms.com" className="flex items-center gap-2 hover:text-primary transition-colors">
-                    <Mail className="h-4 w-4 text-primary" /> info@therealfarms.com
+                  <a href="mailto:Dhananjay.therealfarms@gmail.com" className="flex items-center gap-2 hover:text-primary transition-colors break-all">
+                    <Mail className="h-4 w-4 text-primary shrink-0" /> Dhananjay.therealfarms@gmail.com
+                  </a>
+                  <a href="https://wa.me/qr/6MGJPUKZ3GL7N1" target="_blank" rel="noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
+                    <Phone className="h-4 w-4 text-primary" /> WhatsApp us
                   </a>
                   <p className="flex items-center gap-2">
                     <MapPin className="h-4 w-4 text-primary shrink-0" /> Exports to 23+ countries

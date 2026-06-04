@@ -16,9 +16,9 @@ export const Route = createFileRoute("/contact")({
 });
 
 const channels = [
-  { icon: Mail, k: "Email", v: "info@therealfarms.com", href: "mailto:info@therealfarms.com" },
-  { icon: Phone, k: "Direct call", v: "+91 90000 00000", href: "tel:+919000000000" },
-  { icon: MessageCircle, k: "WhatsApp", v: "Quick inquiry chat", href: "#" },
+  { icon: Mail, k: "Email", v: "Dhananjay.therealfarms@gmail.com", href: "mailto:Dhananjay.therealfarms@gmail.com" },
+  { icon: Phone, k: "Direct call", v: "+91 63521 58758", href: "tel:+916352158758" },
+  { icon: MessageCircle, k: "WhatsApp", v: "Quick inquiry chat", href: "https://wa.me/qr/6MGJPUKZ3GL7N1" },
   { icon: Globe2, k: "Export desk", v: "Worldwide shipments", href: "#" },
 ];
 
@@ -140,6 +140,10 @@ function ContactPage() {
               <label className="block text-sm">
                 <span className="font-medium">Product & quantity</span>
                 <textarea required rows={4} placeholder="e.g. 5 tons turmeric powder, 2 tons sunflower oil" className="mt-1 w-full rounded-lg border border-input bg-background px-3 py-2.5 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-leaf/40" />
+              </label>
+              <label className="block text-sm">
+                <span className="font-medium">Remarks</span>
+                <textarea rows={3} placeholder="Destination port, packaging preferences, timeline, certifications needed…" className="mt-1 w-full rounded-lg border border-input bg-background px-3 py-2.5 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-leaf/40" />
               </label>
               <Button type="submit" size="lg">Send inquiry</Button>
             </div>

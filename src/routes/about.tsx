@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { Button } from "@/components/ui/button";
 import { Leaf, Sprout, ShieldCheck, Globe2, BadgeCheck, Truck, Heart, Award } from "lucide-react";
-import ownerImg from "@/assets/owner-portrait.jpg";
+import ownerImg from "@/assets/founder-dhananjay.jpeg.asset.json";
 import logo from "@/assets/real-farms-logo.asset.json";
 
 export const Route = createFileRoute("/about")({
@@ -63,9 +63,9 @@ function AboutPage() {
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 lg:grid-cols-2">
           <div className="perspective-1000">
             <div className="preserve-3d relative overflow-hidden rounded-3xl border border-border bg-card shadow-2xl transition-transform duration-700 hover:[transform:rotateY(8deg)_rotateX(-4deg)]">
-              <img src={ownerImg} alt="Founder of The Real Farms standing in the family fields" width={1024} height={1024} loading="lazy" className="h-[28rem] w-full object-cover" />
+              <img src={ownerImg.url} alt="Dhananjay Sandipbhai Parmar, founder of The Real Farms" width={1024} height={1024} loading="lazy" className="h-[28rem] w-full object-cover object-top" />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-primary/90 to-transparent p-6 text-primary-foreground">
-                <div className="font-display text-2xl font-semibold">Shri R. Patel</div>
+                <div className="font-display text-2xl font-semibold">Dhananjay Sandipbhai Parmar</div>
                 <div className="text-xs uppercase tracking-widest text-leaf">Founder · Third-generation farmer</div>
               </div>
             </div>
