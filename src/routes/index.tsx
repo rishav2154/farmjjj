@@ -6,7 +6,7 @@ import { SiteLayout } from "@/components/SiteLayout";
 import {
   Leaf, Sprout, Wheat,
   ShieldCheck, Globe2, Truck, BadgeCheck,
-  ArrowRight, Sun, Tractor,
+  ArrowRight, Sun, User, Tractor, MapPinned,
 } from "lucide-react";
 import heroImg from "@/assets/farm-hero.jpg";
 import logo from "@/assets/real-farms-logo.asset.json";
@@ -140,13 +140,13 @@ function Index() {
       <section className="py-24">
         <div className="mx-auto grid max-w-7xl gap-6 px-6 md:grid-cols-3">
           {[
-            { to: "/about" as const, title: "Our Story", desc: "50+ years of farming, three generations of trust." },
-            { to: "/products" as const, title: "Product Catalogue", desc: "Six premium product families, lab-tested." },
-            { to: "/tracking" as const, title: "Live Tracking", desc: "Login to follow your container across ports." },
+            { to: "/about" as const, title: "Our Story", desc: "50+ years of farming, three generations of trust.", Icon: User },
+            { to: "/products" as const, title: "Product Catalogue", desc: "Six premium product families, lab-tested.", Icon: Tractor },
+            { to: "/tracking" as const, title: "Live Tracking", desc: "Login to follow your container across ports.", Icon: MapPinned },
           ].map((c) => (
             <Link key={c.to} to={c.to} className="lift group rounded-2xl border border-border bg-card p-8">
               <div className="grid h-12 w-12 place-items-center rounded-xl bg-leaf/20 text-primary transition-transform group-hover:rotate-6 group-hover:scale-110">
-                <Sprout className="h-6 w-6" />
+                <c.Icon className="h-6 w-6" />
               </div>
               <h3 className="mt-5 font-display text-2xl font-semibold">{c.title}</h3>
               <p className="mt-2 text-sm text-muted-foreground">{c.desc}</p>
