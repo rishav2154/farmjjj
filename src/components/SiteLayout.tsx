@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Link } from "@tanstack/react-router";
+import { Link, NavLink } from "react-router-dom";
 import { ThemeToggle } from "./ThemeToggle";
 import { CursorPop } from "./CursorPop";
 import logo from "@/assets/real-farms-logo.asset.json";
@@ -27,14 +27,16 @@ export function SiteLayout({ children }: { children: ReactNode }) {
           </Link>
           <nav className="hidden items-center gap-6 text-sm font-medium md:flex">
             {navLinks.map((l) => (
-              <Link
+              <NavLink
                 key={l.to}
                 to={l.to}
-                activeOptions={{ exact: l.to === "/" }}
-                className="text-muted-foreground transition-colors hover:text-primary data-[status=active]:text-primary data-[status=active]:font-semibold"
+                end={l.to === "/"}
+                className={({ isActive }) =>
+                  `transition-colors hover:text-primary ${isActive ? "text-primary font-semibold" : "text-muted-foreground"}`
+                }
               >
                 {l.label}
-              </Link>
+              </NavLink>
             ))}
           </nav>
           <div className="flex items-center gap-3">
