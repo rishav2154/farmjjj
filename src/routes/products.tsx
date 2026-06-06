@@ -1,18 +1,6 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { Link } from "react-router-dom";
 import { SiteLayout } from "@/components/SiteLayout";
 import { Milk, Sprout, Wheat, Droplets, Flame, Snowflake, ArrowRight, Stethoscope, MapPin, Phone, Mail, Building2, Truck } from "lucide-react";
-
-export const Route = createFileRoute("/products")({
-  head: () => ({
-    meta: [
-      { title: "Products — Dairy, Grains, Oils, Spices | The Real Farms" },
-      { name: "description", content: "Six premium agricultural product families. Lab-tested, custom-packed and ready for bulk container export." },
-      { property: "og:title", content: "Products — The Real Farms" },
-      { property: "og:description", content: "Six premium agricultural product families, lab-tested and export-ready." },
-    ],
-  }),
-  component: ProductsPage,
-});
 
 const products = [
   { icon: Milk, name: "Dairy Products", desc: "Skimmed & full cream milk powder, butter, ghee, cheese, whey." },
@@ -24,7 +12,7 @@ const products = [
   { icon: Stethoscope, name: "Animal Wellness", desc: "Livestock & poultry veterinary medicines, supplements and feed-grade additives." },
 ];
 
-function ProductsPage() {
+export default function ProductsPage() {
   return (
     <SiteLayout>
       <section className="relative overflow-hidden">

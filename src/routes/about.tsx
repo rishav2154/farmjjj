@@ -1,21 +1,9 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { Link } from "react-router-dom";
 import { SiteLayout } from "@/components/SiteLayout";
 import { Button } from "@/components/ui/button";
 import { Leaf, Sprout, ShieldCheck, Globe2, BadgeCheck, Truck, Heart, Award } from "lucide-react";
 import ownerImg from "@/assets/founder-dhananjay.jpeg.asset.json";
 import logo from "@/assets/real-farms-logo.asset.json";
-
-export const Route = createFileRoute("/about")({
-  head: () => ({
-    meta: [
-      { title: "About — The Real Farms | 50+ Years of Trusted Farming" },
-      { name: "description", content: "Three generations of farming knowledge, now exporting premium agricultural produce to 23+ countries worldwide." },
-      { property: "og:title", content: "About The Real Farms" },
-      { property: "og:description", content: "Three generations of farming knowledge, now exporting premium agricultural produce to 23+ countries." },
-    ],
-  }),
-  component: AboutPage,
-});
 
 const values = [
   { icon: Heart, k: "Trust", v: "Direct relationships with farmers we've known for decades." },
@@ -33,7 +21,7 @@ const timeline = [
   { year: "2021", title: "Global exports begin", desc: "First container shipments to 5 countries — now 23+." },
 ];
 
-function AboutPage() {
+export default function AboutPage() {
   return (
     <SiteLayout>
       <section className="relative overflow-hidden">

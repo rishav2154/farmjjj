@@ -1,5 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { Link } from "@tanstack/react-router";
+import { Link } from "react-router-dom";
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { SiteLayout } from "@/components/SiteLayout";
@@ -10,18 +9,6 @@ import {
 } from "lucide-react";
 import heroImg from "@/assets/farm-hero.jpg";
 import logo from "@/assets/real-farms-logo.asset.json";
-
-export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "The Real Farms — Premium Agricultural Exports to 23+ Countries" },
-      { name: "description", content: "50+ years of farming excellence. Dairy, grains, oils, spices and dehydrated produce shipped from farm to global markets." },
-      { property: "og:title", content: "The Real Farms — From Farm to Global Markets" },
-      { property: "og:description", content: "Premium agricultural exports across 23+ countries — direct farmer-to-buyer supply chain." },
-    ],
-  }),
-  component: Index,
-});
 
 const strengths = [
   { icon: Globe2, label: "23+ Countries Served" },
@@ -61,7 +48,7 @@ function Stat({ value, suffix, label, start }: { value: number; suffix: string; 
   );
 }
 
-function Index() {
+export default function Index() {
   const statsRef = useRef<HTMLDivElement | null>(null);
   const [statsIn, setStatsIn] = useState(false);
   useEffect(() => {

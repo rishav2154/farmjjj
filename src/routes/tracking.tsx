@@ -1,24 +1,12 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { Link } from "react-router-dom";
 import { SiteLayout } from "@/components/SiteLayout";
 import { Button } from "@/components/ui/button";
 import { useState } from "react";
 import { Search, Ship, BadgeCheck, ArrowRight } from "lucide-react";
 
-export const Route = createFileRoute("/tracking")({
-  head: () => ({
-    meta: [
-      { title: "Container Tracking — The Real Farms" },
-      { name: "description", content: "Track your container from farm to port to destination. Real-time logistics updates for every shipment." },
-      { property: "og:title", content: "Container Tracking — The Real Farms" },
-      { property: "og:description", content: "Real-time logistics updates for every shipment." },
-    ],
-  }),
-  component: TrackingPage,
-});
-
 const steps = ["Order Confirmed", "Processing", "Packed", "Container Loaded", "Port Departure", "In Transit", "Customs Clearance", "Delivered"];
 
-function TrackingPage() {
+export default function TrackingPage() {
   const [code, setCode] = useState("");
   const [active, setActive] = useState<number | null>(null);
 
