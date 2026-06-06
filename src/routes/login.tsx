@@ -1,21 +1,11 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { Link } from "react-router-dom";
 import { SiteLayout } from "@/components/SiteLayout";
 import { Button } from "@/components/ui/button";
 import { useState } from "react";
 import { ShieldCheck, Mail, Phone, KeyRound } from "lucide-react";
 import logo from "@/assets/real-farms-logo.asset.json";
 
-export const Route = createFileRoute("/login")({
-  head: () => ({
-    meta: [
-      { title: "Login — Buyer Portal | The Real Farms" },
-      { name: "description", content: "Secure login for buyers and farm partners. Track orders, view invoices and shipment status." },
-    ],
-  }),
-  component: LoginPage,
-});
-
-function LoginPage() {
+export default function LoginPage() {
   const [mode, setMode] = useState<"email" | "otp">("email");
 
   return (

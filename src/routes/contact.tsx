@@ -1,19 +1,6 @@
-import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { Button } from "@/components/ui/button";
 import { Mail, Phone, MapPin, MessageCircle, Globe2, Building2, Clock, Truck } from "lucide-react";
-
-export const Route = createFileRoute("/contact")({
-  head: () => ({
-    meta: [
-      { title: "Contact — The Real Farms" },
-      { name: "description", content: "Request a quote, samples or pricing. Exporting premium agricultural products to 23+ countries." },
-      { property: "og:title", content: "Contact — The Real Farms" },
-      { property: "og:description", content: "Request a quote, samples or pricing." },
-    ],
-  }),
-  component: ContactPage,
-});
 
 const channels = [
   { icon: Mail, k: "Email", v: "Dhananjay.therealfarms@gmail.com", href: "mailto:Dhananjay.therealfarms@gmail.com" },
@@ -45,7 +32,7 @@ const addresses = [
   },
 ];
 
-function ContactPage() {
+export default function ContactPage() {
   return (
     <SiteLayout>
       <section className="relative overflow-hidden">
